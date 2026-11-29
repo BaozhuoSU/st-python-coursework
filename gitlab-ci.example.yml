@@ -1,0 +1,12 @@
+# Teaching example. Adapt and save as .gitlab-ci.yml in the student's repository.
+image: python:3.11-slim
+
+test_package:
+  script:
+    - python -m pip install -r requirements.txt
+    - python collect_evidence.py project --label ci
+  artifacts:
+    when: always
+    paths:
+      - evidence/
+    expire_in: 30 days

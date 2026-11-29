@@ -1,0 +1,82 @@
+{
+  "R01": {
+    "id": "R01-STUDENT01",
+    "requirement_id": "R01",
+    "interface": "slugify",
+    "technique": "equivalence partitioning",
+    "text": "Hello, World!",
+    "options": {},
+    "expected": "hello-world",
+    "reason": "Editable example for the R01 requirement."
+  },
+  "R02": {
+    "id": "R02-STUDENT01",
+    "requirement_id": "R02",
+    "interface": "slugify",
+    "technique": "option combination",
+    "text": "Hello World!",
+    "options": {
+      "lowercase": false,
+      "separator": "_"
+    },
+    "expected": "Hello_World",
+    "reason": "Editable example for the R02 requirement."
+  },
+  "R03": {
+    "id": "R03-STUDENT01",
+    "requirement_id": "R03",
+    "interface": "slugify",
+    "technique": "boundary value analysis",
+    "text": "Alpha Beta",
+    "options": {
+      "max_length": 8
+    },
+    "expected": "alpha-be",
+    "reason": "Editable example for the R03 requirement."
+  },
+  "R04": {
+    "id": "R04-STUDENT01",
+    "requirement_id": "R04",
+    "interface": "smart_truncate",
+    "technique": "whole-word truncation",
+    "text": "alpha beta",
+    "options": {
+      "max_length": 7,
+      "word_boundary": true
+    },
+    "expected": "alpha",
+    "reason": "Editable example for the R04 requirement."
+  },
+  "R05": {
+    "id": "R05-STUDENT01",
+    "requirement_id": "R05",
+    "interface": "cli",
+    "technique": "end-to-end normal path",
+    "args": [
+      "--max-length",
+      "7",
+      "--word-boundary",
+      "--",
+      "Alpha beta"
+    ],
+    "expected": {
+      "exit_code": 0,
+      "stdout": "alpha\n"
+    },
+    "reason": "Editable example for the R05 requirement."
+  },
+  "R06": {
+    "id": "R06-STUDENT01",
+    "requirement_id": "R06",
+    "interface": "slugify",
+    "technique": "functional test",
+    "text": "The Quick Fox",
+    "options": {
+      "stopwords": [
+        "the"
+      ]
+    },
+    "expected": "quick-fox",
+    "reason": "Editable example for the R06 requirement."
+  }
+}

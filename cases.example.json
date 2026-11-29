@@ -1,0 +1,12 @@
+[
+  {
+    "id": "DEMO-DOC-01",
+    "requirement_id": "DEMO-ASCII",
+    "technique": "documented example",
+    "interface": "slugify",
+    "text": "This is a test ---",
+    "options": {},
+    "expected": "this-is-a-test",
+    "reason": "Demonstration taken from the python-slugify 8.0.4 PyPI documentation. Replace with your own case and explanation for coursework."
+  }
+]
